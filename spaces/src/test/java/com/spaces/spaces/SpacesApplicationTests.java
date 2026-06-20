@@ -11,4 +11,10 @@ class SpacesApplicationTests {
     @Test
     void contextLoads() {
     }
+
+    // SE AGREGA PARA EL 100%
+	@Test
+	void mainEjecutaAplicacion() {
+		SpacesApplication.main(new String[] {});
+	}
 }
